@@ -1,0 +1,50 @@
+﻿Sprint 1 Individual Report - Emilio Arias
+ITMT 430 Systems Integration
+February 8, 2026
+
+ROLE FOR THIS SPRINT
+Project Manager + Frontend Developer
+
+WHAT I WAS SUPPOSED TO DO
+- Get the team organized and make sure everyone knows their role
+- Set up the project repository with a clean structure
+- Build out the initial landing page for the app
+- Write up the requirements doc so we all know what we're building
+
+WHAT I ACTUALLY GOT DONE
+
+Project Setup & Organization
+I created the GitHub repo and organized it into folders for frontend, backend, docs, database, and tests. Made sure we have a clear structure so nobody's stepping on each other's code. Also wrote the README so anyone can understand what we're building and who's working on what.
+
+Frontend Development
+Built the landing page from scratch. Went with a clean design - gradient hero section, feature cards explaining what the app does, and a responsive layout that works on mobile. Used HTML/CSS with flexbox and grid for the layout. Kept it simple but professional looking.
+
+The page has:
+- Navigation bar with logo and links
+- Hero section explaining what the app is
+- Four feature cards (meal calendar, recipes, shopping lists, favorites)
+- About section mentioning it's our class project
+- Basic footer
+
+Made sure the colors work well together and added hover effects on buttons/links. Tested it on my phone and it scales properly.
+
+Documentation
+Wrote the requirements document explaining what we're building and why. Broke down the core features (meal planning calendar, recipe database, shopping list generator, user accounts) and explained who we're building this for. Also noted what we're NOT building yet so we don't get scope creep.
+
+Team Coordination
+Posted in Discord to get everyone aligned on their roles. Made sure Joseph knows he's handling UI/UX, Brendan's got DevOps covered, Aahil's on backend/database, and Darren's handling testing.
+
+TECH I USED
+- HTML5 and CSS3 for the frontend
+- Git for version control
+- VS Code as my editor
+- GitHub for hosting the repo
+
+CHALLENGES
+Honestly the hardest part was just getting everyone to respond in Discord and figuring out the timeline. Also had some annoying issues with Git commands on Windows PowerShell but figured it out.
+
+WHAT'S NEXT FOR SPRINT 2
+For the next sprint I'll be working on making the meal planning calendar actually functional - right now it's just mockups. Need to add JavaScript to handle dragging recipes onto days, and eventually connect it to whatever API Aahil builds on the backend.
+
+TIME SPENT
+Probably around 7-8 hours total between coding, documentation, and coordinating with the team.
